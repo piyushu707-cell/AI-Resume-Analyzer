@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Chroma Database
+chroma_db/
+
+# Uploaded Files
+uploaded_resume/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Build
+dist/
+build/
